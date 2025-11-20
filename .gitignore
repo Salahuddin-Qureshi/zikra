@@ -32,9 +32,5 @@ Thumbs.db
 *.code-workspace
 
 # Credentials
-credentials.json
-*.json
-!package.json
-!package-lock.json
-!tsconfig.json
+**/credentials.json
 

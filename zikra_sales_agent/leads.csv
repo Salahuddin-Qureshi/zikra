@@ -1,0 +1,7 @@
+lead_id,name,age,country,interest,status,last_interaction
+6b8cea68-0c66-40bd-a457-9b2a176ea4a6,John,25,USA,Software,secured,2025-05-13T17:35:44.432229
+95623ab8-cda5-4dbd-9a90-c1a1607f774f,Sarah,30,,,initiated,2025-05-13T17:35:48.477998
+4628adcc-6cf8-4d39-bda0-b4bdcbe06703,Mike,,,,initiated,2025-05-13T17:35:53.570448
+c966dfc2-3c25-461a-81e5-7d2e9bf25b92,John,,,,no_response,2025-05-13T17:58:50.546294
+13d4c0dc-8579-4756-a0d8-be6887a02faf,Sarah,,,,initiated,2025-05-13T17:58:52.737833
+36578bfe-7539-4097-9668-36e3fe28d224,Mike,,,,initiated,2025-05-13T17:58:59.113979

@@ -1,0 +1,32 @@
+{
+  "85299cce-19f0-4e0b-a9f3-09d13375c17e": {
+    "lead_id": "85299cce-19f0-4e0b-a9f3-09d13375c17e",
+    "name": "Alice",
+    "age": "25",
+    "country": "USA",
+    "interest": "AI Software",
+    "status": "secured",
+    "last_interaction": "2025-05-10T04:10:53.862438",
+    "current_question": "interest"
+  },
+  "a3840391-d5c8-4552-81fb-222f0eb95d00": {
+    "lead_id": "a3840391-d5c8-4552-81fb-222f0eb95d00",
+    "name": "Bob",
+    "age": "30",
+    "country": "UK",
+    "interest": null,
+    "status": "initiated",
+    "last_interaction": "2025-05-10T04:10:58.197444",
+    "current_question": "interest"
+  },
+  "35bbf6a4-0273-4d79-8416-151ab89498ae": {
+    "lead_id": "35bbf6a4-0273-4d79-8416-151ab89498ae",
+    "name": "Charlie",
+    "age": null,
+    "country": null,
+    "interest": null,
+    "status": "no_response",
+    "last_interaction": "2025-05-10T04:11:00.313186",
+    "current_question": "consent"
+  }
+}
